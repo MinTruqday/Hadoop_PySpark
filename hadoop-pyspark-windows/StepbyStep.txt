@@ -1,0 +1,6 @@
+-- Prerequisites --
+Step 1: Build the Docker Image
+    docker build -t hadoop-pyspark-windows:latest .
+
+Step 2: Run the Container
+    docker run -it -v C:\Users\YourUsername\hadoop-pyspark-windows:/app hadoop-pyspark-windows:latest

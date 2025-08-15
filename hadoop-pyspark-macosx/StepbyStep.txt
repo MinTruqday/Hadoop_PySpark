@@ -1,0 +1,15 @@
+-- Prerequisites --
+Step 1: Build the Docker Image
+    docker build -t hadoop-pyspark-macosx:latest .
+
+Step 2: Run the Container
+    docker run -it -v $(pwd):/app hadoop-pyspark-macosx:latest
+
+-- Run Python Code with PySpark --
+    python3 /app/<>.py
+
+-- Exit PySpark --
+    exit
+
+-- Wipe out everything unused in Docker --
+    docker system prune -a
